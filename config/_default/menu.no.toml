@@ -15,6 +15,11 @@
     url = "/no/post/20260613-hermod/"
     weight = 2
 
+[[main]]
+    parent = "apps"
+    name = "VolCalc"
+    url = "/no/post/20261128-volcalc/"
+    weight = 2
 
 [[main]]
     name = "Tags"

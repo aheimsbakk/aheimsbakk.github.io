@@ -16,6 +16,12 @@
     weight = 2
 
 [[main]]
+    parent = "apps"
+    name = "VolCalc"
+    url = "/post/20261128-volcalc/"
+    weight = 2
+
+[[main]]
     name = "Tags"
     url = "tags"
     weight = 4
