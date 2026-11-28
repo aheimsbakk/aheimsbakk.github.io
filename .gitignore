@@ -7,3 +7,6 @@ public/
 # Hugo binary and download metadata (managed by build.sh)
 hugo
 .hugo_info
+
+# Ignore MAC stuff
+.DS_Store
