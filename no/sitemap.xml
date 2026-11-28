@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sanntid.org/no/</loc>
-    <lastmod>2026-06-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -15,8 +15,21 @@
                 href="https://sanntid.org/no/"
                 />
   </url><url>
+    <loc>https://sanntid.org/no/tags/3d-printing/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://sanntid.org/tags/3d-printing/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="no"
+                href="https://sanntid.org/no/tags/3d-printing/"
+                />
+  </url><url>
     <loc>https://sanntid.org/no/tags/app/</loc>
-    <lastmod>2026-06-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -26,6 +39,71 @@
                 rel="alternate"
                 hreflang="no"
                 href="https://sanntid.org/no/tags/app/"
+                />
+  </url><url>
+    <loc>https://sanntid.org/no/categories/blogs/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://sanntid.org/categories/blogs/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="no"
+                href="https://sanntid.org/no/categories/blogs/"
+                />
+  </url><url>
+    <loc>https://sanntid.org/no/categories/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://sanntid.org/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="no"
+                href="https://sanntid.org/no/categories/"
+                />
+  </url><url>
+    <loc>https://sanntid.org/no/tags/fdm/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://sanntid.org/tags/fdm/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="no"
+                href="https://sanntid.org/no/tags/fdm/"
+                />
+  </url><url>
+    <loc>https://sanntid.org/no/tags/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://sanntid.org/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="no"
+                href="https://sanntid.org/no/tags/"
+                />
+  </url><url>
+    <loc>https://sanntid.org/no/post/20261128-volcalc/</loc>
+    <lastmod>2026-11-28T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://sanntid.org/post/20261128-volcalc/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="no"
+                href="https://sanntid.org/no/post/20261128-volcalc/"
                 />
   </url><url>
     <loc>https://sanntid.org/no/categories/blog/</loc>
@@ -39,19 +117,6 @@
                 rel="alternate"
                 hreflang="no"
                 href="https://sanntid.org/no/categories/blog/"
-                />
-  </url><url>
-    <loc>https://sanntid.org/no/categories/</loc>
-    <lastmod>2026-06-13T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://sanntid.org/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="no"
-                href="https://sanntid.org/no/categories/"
                 />
   </url><url>
     <loc>https://sanntid.org/no/post/20260613-hermod/</loc>
@@ -82,19 +147,6 @@
   </url><url>
     <loc>https://sanntid.org/no/tags/sikkerhet/</loc>
     <lastmod>2026-06-13T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://sanntid.org/no/tags/</loc>
-    <lastmod>2026-06-13T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://sanntid.org/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="no"
-                href="https://sanntid.org/no/tags/"
-                />
   </url><url>
     <loc>https://sanntid.org/no/tags/howto/</loc>
     <lastmod>2026-04-10T00:00:00+00:00</lastmod>

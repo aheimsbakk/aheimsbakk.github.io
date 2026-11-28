@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fdm on sanntid.org</title>
+    <link>https://sanntid.org/tags/fdm/</link>
+    <description>Recent content in Fdm on sanntid.org</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <managingEditor>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</managingEditor>
+    <webMaster>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</webMaster>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://sanntid.org/tags/fdm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>VolCalc</title>
+      <link>https://sanntid.org/post/20261128-volcalc/</link>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
+      <guid>https://sanntid.org/post/20261128-volcalc/</guid>
+      <description>&lt;p&gt;Less trial and error, and better results with new filaments. Set the volumetric speed in the &lt;a href=&#34;https://en.wikipedia.org/wiki/Slicer_%283D_printing%29&#34;&gt;slicer&lt;/a&gt;, and the slicer works out the speed itself.&lt;/p&gt;&#xA;&lt;p&gt;Try the volumetric speed calculator &lt;a href=&#34;https://sanntid.org/volcalc/&#34;&gt;VolCalc&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
