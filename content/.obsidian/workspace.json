@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "post/20261128-volcalc.en.md",
+                "file": "post/20261129-qgen.en.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "20261128-volcalc.en"
+              "title": "20261129-qgen.en"
             }
           }
         ]
@@ -195,13 +195,15 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "5a3c0f4e2be36670",
+  "active": "c114aa29100b6266",
   "lastOpenFiles": [
+    "post/20261129-qgen.no.md",
+    "_index.en.md",
+    "post/20261129-qgen.en.md",
     "post/20261128-volcalc.no.md",
     "post/20261128-volcalc.en.md",
     "post/20260613-hermod.no.md",
     "post/20260613-hermod.en.md",
-    "_index.en.md",
     "_index.no.md",
     "page/kollektiv.no.md",
     "page/kollektiv.en.md",
@@ -223,8 +225,6 @@
     "tags/_index.md",
     "page/about.md",
     "tags",
-    "post/20200807-hardware-unit-hang.md",
-    "post/20210227-pihole-lists.md",
     "CNAME~",
     "term",
     "categories/uris",
