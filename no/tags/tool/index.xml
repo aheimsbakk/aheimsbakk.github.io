@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tool on sanntid.org</title>
+    <link>https://sanntid.org/no/tags/tool/</link>
+    <description>Recent content in Tool on sanntid.org</description>
+    <generator>Hugo</generator>
+    <language>no</language>
+    <managingEditor>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</managingEditor>
+    <webMaster>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</webMaster>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://sanntid.org/no/tags/tool/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>QGen</title>
+      <link>https://sanntid.org/no/post/20261129-qgen/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
+      <guid>https://sanntid.org/no/post/20261129-qgen/</guid>
+      <description>&lt;p&gt;En veldig kort blogpost for å publisere min QR-kode generator QGen. Den er laget i vanilla Javascript, uten eksterne avhengigheter. Ingen reklame. Kun en enkel nettside hosted på GitHub pages.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

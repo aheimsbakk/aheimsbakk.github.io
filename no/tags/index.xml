@@ -8,20 +8,27 @@
     <language>no</language>
     <managingEditor>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</managingEditor>
     <webMaster>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</webMaster>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://sanntid.org/no/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>App</title>
+      <link>https://sanntid.org/no/tags/app/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
+      <guid>https://sanntid.org/no/tags/app/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tool</title>
+      <link>https://sanntid.org/no/tags/tool/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
+      <guid>https://sanntid.org/no/tags/tool/</guid>
+      <description></description>
+    </item>
     <item>
       <title>3d-Printing</title>
       <link>https://sanntid.org/no/tags/3d-printing/</link>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
       <guid>https://sanntid.org/no/tags/3d-printing/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>App</title>
-      <link>https://sanntid.org/no/tags/app/</link>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
-      <guid>https://sanntid.org/no/tags/app/</guid>
       <description></description>
     </item>
     <item>

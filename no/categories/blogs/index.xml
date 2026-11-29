@@ -8,8 +8,15 @@
     <language>no</language>
     <managingEditor>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</managingEditor>
     <webMaster>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</webMaster>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://sanntid.org/no/categories/blogs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>QGen</title>
+      <link>https://sanntid.org/no/post/20261129-qgen/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate><author>arnulf.heimsbakk@gmail.com (Arnulf Heimsbakk)</author>
+      <guid>https://sanntid.org/no/post/20261129-qgen/</guid>
+      <description>&lt;p&gt;En veldig kort blogpost for å publisere min QR-kode generator QGen. Den er laget i vanilla Javascript, uten eksterne avhengigheter. Ingen reklame. Kun en enkel nettside hosted på GitHub pages.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>VolCalc</title>
       <link>https://sanntid.org/no/post/20261128-volcalc/</link>
