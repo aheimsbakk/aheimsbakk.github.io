@@ -28,6 +28,12 @@
     weight = 2
 
 [[main]]
+    parent = "apps"
+    name = "FODMAP"
+    url = "https://fodmap.sanntid.org"
+    weight = 2
+
+[[main]]
     name = "Tags"
     url = "tags"
     weight = 4
